@@ -1,0 +1,179 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>To Tonty 💜</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Poppins:wght@300;400;500;600&display=swap');
+
+*{box-sizing:border-box}
+body{
+ margin:0;
+ background:linear-gradient(145deg,#160f27,#302044,#191329);
+ color:#fff;
+ font-family:Poppins,sans-serif;
+ text-align:center;
+ overflow-x:hidden;
+}
+header{padding:65px 20px 35px}
+.tag{color:#d9baff;letter-spacing:4px;font-size:11px}
+h1{
+ font-family:'Playfair Display',serif;
+ font-size:clamp(42px,12vw,72px);
+ margin:20px 0 5px;
+ color:#f0ddff;
+}
+.subtitle{color:#d8c7e8;font-size:14px}
+button{
+ border:1px solid #d7b8fa;
+ color:white;
+ background:#8059a5;
+ padding:13px 24px;
+ border-radius:30px;
+ font:inherit;
+ cursor:pointer;
+ margin:12px 5px;
+}
+button:active{transform:scale(.96)}
+section{padding:35px 20px;max-width:750px;margin:auto}
+h2{font-family:'Playfair Display',serif;color:#e8d1ff;font-size:29px}
+.intro{
+ background:#ffffff10;
+ border:1px solid #ffffff20;
+ border-radius:22px;
+ padding:25px;
+ line-height:1.9;
+ color:#e8dff0;
+}
+.grid{
+ display:grid;
+ grid-template-columns:repeat(2,minmax(0,1fr));
+ gap:12px;
+ margin-top:25px;
+}
+.card{
+ background:#ffffff12;
+ border:1px solid #ffffff25;
+ border-radius:17px;
+ padding:20px 8px;
+}
+.card span{display:block;font-size:27px;margin-bottom:9px}
+.card strong{font-size:13px;color:#f0dcff}
+.stars{
+ display:grid;
+ grid-template-columns:repeat(3,1fr);
+ gap:15px;
+ margin-top:25px;
+}
+.star{
+ background:#ffffff10;
+ border:1px solid #ffffff20;
+ border-radius:18px;
+ padding:20px 5px;
+ font-size:32px;
+ cursor:pointer;
+}
+.star small{display:block;font-size:10px;color:#d8c7e8;margin-top:7px}
+.message{
+ display:none;
+ background:#f1e4ff;
+ color:#38234c;
+ padding:22px;
+ border-radius:18px;
+ margin-top:20px;
+ line-height:1.8;
+}
+footer{padding:40px 15px;color:#c6afd9;font-size:12px}
+.heart{color:#e9a8db}
+</style>
+</head>
+<body>
+
+<header>
+ <div class="tag">A LITTLE WORLD MADE FOR YOU</div>
+ <h1>To Tonty</h1>
+ <p class="subtitle">My Fav Footballer Girl 💜</p>
+ <button onclick="document.getElementById('welcome').scrollIntoView({behavior:'smooth'})">
+  Enter our little world ✨
+ </button>
+</header>
+
+<section id="welcome">
+ <div class="intro">
+  <h2>Hey, Tonty! 💌</h2>
+  <p>
+   This little corner of the internet is just for you.
+   A place for your dreams, your crazy talents,
+   your beautiful heart, and all the little things
+   that make you YOU.
+  </p>
+  <p>Because ordinary words aren't enough to celebrate you. 💜</p>
+ </div>
+</section>
+
+<section>
+ <h2>Eight sides of you ✨</h2>
+ <p class="subtitle">Eight nicknames. One unforgettable girl.</p>
+ <div class="grid">
+  <div class="card"><span>⚽</span><strong>My Fav Footballer</strong></div>
+  <div class="card"><span>💜</span><strong>My Man</strong></div>
+  <div class="card"><span>🌷</span><strong>My Hima</strong></div>
+  <div class="card"><span>✍️</span><strong>My Writer</strong></div>
+  <div class="card"><span>🫧</span><strong>My Bubbles</strong></div>
+  <div class="card"><span>🍓</span><strong>My Strawberry</strong></div>
+  <div class="card"><span>🛡️</span><strong>My Bodyguard</strong></div>
+  <div class="card"><span>🥊</span><strong>My Boxing Player</strong></div>
+ </div>
+</section>
+
+<section>
+ <h2>Little stars, little secrets 🌟</h2>
+ <p class="subtitle">Tap a star. There's a little message waiting.</p>
+ <div class="stars">
+  <div class="star" onclick="reveal(0)">⭐<small>One</small></div>
+  <div class="star" onclick="reveal(1)">✨<small>Two</small></div>
+  <div class="star" onclick="reveal(2)">🌟<small>Three</small></div>
+  <div class="star" onclick="reveal(3)">💫<small>Four</small></div>
+  <div class="star" onclick="reveal(4)">⭐<small>Five</small></div>
+  <div class="star" onclick="reveal(5)">✨<small>Six</small></div>
+ </div>
+ <div class="message" id="message"></div>
+</section>
+
+<section>
+ <h2>A little reminder 💌</h2>
+ <div class="intro">
+  You are so much more than your achievements.
+  Keep writing, keep playing, keep dreaming,
+  and never stop being your wonderful self.
+  <br><br>
+  You deserve all the good things coming your way.
+  <br><br>
+  <span class="heart">Made with love, just for you. 💜</span>
+ </div>
+</section>
+
+<footer>
+ Made specially for Tonty · With love, always 💜
+</footer>
+
+<script>
+const messages=[
+ "Never forget how special you are. 💜",
+ "The world needs more of your beautiful energy. ✨",
+ "Keep chasing every dream, football star! ⚽",
+ "Your stories deserve to be written and read. ✍️",
+ "A little reminder: you are appreciated more than you know. 🌷",
+ "This is your little corner. Come back whenever you need a smile. 💌"
+];
+function reveal(i){
+ const box=document.getElementById('message');
+ box.textContent=messages[i];
+ box.style.display='block';
+ box.scrollIntoView({behavior:'smooth',block:'center'});
+}
+</script>
+</body>
+</html>
